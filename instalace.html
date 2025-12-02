@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Bezpečný dům – Instalace systému</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Základní rady pro instalaci zabezpečovacího systému.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+<div class="wrapper">
+    <header>
+        <img src="img/logo.png" alt="Logo Bezpečný dům" class="logo">
+        <div>
+            <div class="site-title">Bezpečný dům</div>
+            <div class="site-subtitle">Instalace a nastavení</div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Úvod</a></li>
+            <li><a href="systemy.html">Typy systémů</a></li>
+            <li><a href="komponenty.html">Komponenty</a></li>
+            <li><a href="instalace.html" class="active">Instalace</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Instalace zabezpečovacího systému</h1>
+
+        <p>
+            U složitějších systémů je vhodné obrátit se na certifikovanou montážní firmu.
+            Přesto je dobré znát základní zásady umístění detektorů a nastavení.
+        </p>
+
+        <h2>Základní doporučení</h2>
+        <ol>
+            <li>Plánovat rozvody a umístění prvků už ve fázi projektu domu.</li>
+            <li>Neumisťovat detektory přímo proti oknům nebo zdrojům tepla.</li>
+            <li>Otestovat dosah bezdrátových prvků před finální montáží.</li>
+            <li>Pravidelně kontrolovat funkčnost systému a záložní baterie.</li>
+        </ol>
+
+        <h2>Příklady chráněných zón</h2>
+        <div class="columns">
+            <section class="column card">
+                <h3>Perimetr</h3>
+                <p>Okna, dveře a branky – magnetické kontakty, venkovní závory.</p>
+            </section>
+            <section class="column card">
+                <h3>Interiér</h3>
+                <p>Chodby, obytné místnosti – PIR detektory, případně kamerové hlídání.</p>
+            </section>
+            <section class="column card">
+                <h3>Technologie</h3>
+                <p>Kotelna, serverovna – kombinované detektory, čidla kouře či úniku plynu.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <span>&copy; <span id="year"></span> Bezpečný dům </span>
+        <span>Autor: Jakub Trojáček</span>
+    </footer>
+</div>
+
+<button id="to-top" onclick="scrollToTop()">Nahoru</button>
+</body>
+</html>
